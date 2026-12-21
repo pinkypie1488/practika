@@ -1,0 +1,54 @@
+﻿name: Deploy to Yandex Cloud
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+env:
+  REGISTRY: cr.yandex/crpv8mnjdpr87d5ueftt
+  IMAGE_NAME: semeynaya-praktika
+  CONTAINER_NAME: semeynaya-praktika
+  FOLDER_ID: b1gsfaiennfuf9auas5e
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Login to Yandex Container Registry
+        uses: yc-actions/yc-cr-login@v3
+        with:
+          yc-sa-json-credentials: ${{ secrets.YC_SA_JSON_CREDENTIALS }}
+
+      - name: Build and push image
+        run: |
+          IMAGE_TAG="${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ github.sha }}"
+          IMAGE_LATEST="${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:latest"
+          docker build -t "$IMAGE_TAG" -t "$IMAGE_LATEST" .
+          docker push "$IMAGE_TAG"
+          docker push "$IMAGE_LATEST"
+          echo "IMAGE_TAG=$IMAGE_TAG" >> $GITHUB_ENV
+
+      - name: Deploy Serverless Container
+        uses: yc-actions/yc-sls-container-deploy@v4
+        with:
+          yc-sa-json-credentials: ${{ secrets.YC_SA_JSON_CREDENTIALS }}
+          container-name: ${{ env.CONTAINER_NAME }}
+          folder-id: ${{ env.FOLDER_ID }}
+          revision-service-account-id: ${{ secrets.YC_DEPLOY_SA_ID }}
+          revision-cores: 1
+          revision-memory: 512Mb
+          revision-core-fraction: 100
+          revision-concurrency: 8
+          revision-image-url: ${{ env.IMAGE_TAG }}
+          revision-execution-timeout: 60
+          revision-container-port: 3001
+          revision-env: |
+            NODE_ENV=production
+            TRUST_PROXY=1
+            ADMIN_PASSWORD=${{ secrets.ADMIN_PASSWORD }}
