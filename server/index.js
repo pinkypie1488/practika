@@ -286,8 +286,10 @@ function createToken() {
 }
 
 function bearer(req) {
-  const header = req.headers.authorization || "";
-  return header.startsWith("Bearer ") ? header.slice(7) : "";
+  const token = String(req.headers["x-admin-token"] || "").trim();
+  if (token) return token;
+  const header = String(req.headers.authorization || "");
+  return header.startsWith("Bearer ") ? header.slice(7).trim() : "";
 }
 
 function isAuthorized(req) {

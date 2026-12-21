@@ -47,7 +47,7 @@ export async function apiLogout() {
   try {
     await request("/api/logout", {
       method: "POST",
-      headers: { Authorization: `Bearer ${getToken()}` },
+      headers: { 'X-Admin-Token': getToken() },
     });
   } finally {
     setToken("");
@@ -56,7 +56,7 @@ export async function apiLogout() {
 
 export async function apiCheck() {
   return request("/api/auth", {
-    headers: { Authorization: `Bearer ${getToken()}` },
+    headers: { 'X-Admin-Token': getToken() },
   });
 }
 
@@ -67,21 +67,21 @@ export async function apiGetContent() {
 export async function apiSaveContent(content) {
   return request("/api/content", {
     method: "PUT",
-    headers: { Authorization: `Bearer ${getToken()}` },
+    headers: { 'X-Admin-Token': getToken() },
     body: JSON.stringify(content),
   });
 }
 
 export async function apiGetRequests() {
   return request("/api/requests", {
-    headers: { Authorization: `Bearer ${getToken()}` },
+    headers: { 'X-Admin-Token': getToken() },
   });
 }
 
 export async function apiDeleteRequest(id) {
   return request(`/api/requests/${id}`, {
     method: "DELETE",
-    headers: { Authorization: `Bearer ${getToken()}` },
+    headers: { 'X-Admin-Token': getToken() },
   });
 }
 
@@ -103,14 +103,14 @@ export async function apiCreateAppointment(payload) {
 
 export async function apiGetAppointments() {
   return request("/api/appointments", {
-    headers: { Authorization: `Bearer ${getToken()}` },
+    headers: { 'X-Admin-Token': getToken() },
   });
 }
 
 export async function apiUpdateAppointment(id, payload) {
   return request(`/api/appointments/${id}`, {
     method: "PATCH",
-    headers: { Authorization: `Bearer ${getToken()}` },
+    headers: { 'X-Admin-Token': getToken() },
     body: JSON.stringify(payload),
   });
 }
@@ -118,7 +118,7 @@ export async function apiUpdateAppointment(id, payload) {
 export async function apiDeleteAppointment(id) {
   return request(`/api/appointments/${id}`, {
     method: "DELETE",
-    headers: { Authorization: `Bearer ${getToken()}` },
+    headers: { 'X-Admin-Token': getToken() },
   });
 }
 
@@ -134,7 +134,7 @@ export async function apiCreateChatThread(payload) {
 export async function apiGetChatThread(id, token) {
   const headers = {};
   if (token) headers["X-Chat-Token"] = token;
-  if (getToken()) headers.Authorization = `Bearer ${getToken()}`;
+  if (getToken()) headers['X-Admin-Token'] = getToken();
   return request(`/api/chat/threads/${encodeURIComponent(id)}`, { headers });
 }
 
@@ -150,14 +150,14 @@ export async function apiSendChatMessage(id, token, text) {
 
 export async function apiGetChatThreads() {
   return request("/api/chat/threads", {
-    headers: { Authorization: `Bearer ${getToken()}` },
+    headers: { 'X-Admin-Token': getToken() },
   });
 }
 
 export async function apiReplyChatThread(id, text) {
   return request(`/api/chat/threads/${encodeURIComponent(id)}/messages`, {
     method: "POST",
-    headers: { Authorization: `Bearer ${getToken()}` },
+    headers: { 'X-Admin-Token': getToken() },
     body: JSON.stringify({ text }),
   });
 }
@@ -165,7 +165,7 @@ export async function apiReplyChatThread(id, text) {
 export async function apiUpdateChatThread(id, payload) {
   return request(`/api/chat/threads/${encodeURIComponent(id)}`, {
     method: "PATCH",
-    headers: { Authorization: `Bearer ${getToken()}` },
+    headers: { 'X-Admin-Token': getToken() },
     body: JSON.stringify(payload),
   });
 }
@@ -173,6 +173,6 @@ export async function apiUpdateChatThread(id, payload) {
 export async function apiDeleteChatThread(id) {
   return request(`/api/chat/threads/${encodeURIComponent(id)}`, {
     method: "DELETE",
-    headers: { Authorization: `Bearer ${getToken()}` },
+    headers: { 'X-Admin-Token': getToken() },
   });
 }
