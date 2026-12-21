@@ -1,0 +1,110 @@
+{
+  "threads": [
+    {
+      "id": "ea766360-6071-4c26-b36a-29bf2e24739b",
+      "token": "e5c7f8c8e8aadc1092e1a4fdaddcd4f22700a8cec64f9ad7",
+      "name": "ывпава",
+      "phone": "+7 (910) 121-44-80",
+      "createdAt": "2026-12-14T13:58:16.211Z",
+      "updatedAt": "2026-12-14T13:58:33.137Z",
+      "status": "open",
+      "unreadForAdmin": 0,
+      "unreadForVisitor": 0,
+      "messages": [
+        {
+          "id": "48afe3b4-aac9-40ef-98a2-8e6e8671d28d",
+          "sender": "clinic",
+          "text": "Здравствуйте! Это администратор клиники «Семейная Практика». Напишите ваш вопрос — мы поможем выбрать клинику, врача и удобное время.",
+          "createdAt": "2026-12-14T13:58:16.211Z"
+        },
+        {
+          "id": "23251bf9-901a-4abd-88d3-f5ee54c4bff3",
+          "sender": "visitor",
+          "text": "кто ты такой",
+          "createdAt": "2026-12-14T13:58:16.211Z"
+        },
+        {
+          "id": "0a5a92ba-f208-4d9d-8bab-a2b0cdf55825",
+          "sender": "visitor",
+          "author": "ывпава",
+          "text": "арапр",
+          "createdAt": "2026-12-14T13:58:18.878Z"
+        },
+        {
+          "id": "05dcd83e-5b04-4191-9eb9-b7a7838b6d49",
+          "sender": "visitor",
+          "author": "ывпава",
+          "text": "ар",
+          "createdAt": "2026-12-14T13:58:19.167Z"
+        },
+        {
+          "id": "ee765f2a-eeee-414a-bc11-51690f0ec0b6",
+          "sender": "visitor",
+          "author": "ывпава",
+          "text": "ап",
+          "createdAt": "2026-12-14T13:58:19.383Z"
+        },
+        {
+          "id": "687459be-820f-4b99-a9be-f33f690ffaa9",
+          "sender": "visitor",
+          "author": "ывпава",
+          "text": "р",
+          "createdAt": "2026-12-14T13:58:19.579Z"
+        },
+        {
+          "id": "3a71fac2-e979-47ea-9d6b-8fe75f97aee5",
+          "sender": "visitor",
+          "author": "ывпава",
+          "text": "апр",
+          "createdAt": "2026-12-14T13:58:19.768Z"
+        },
+        {
+          "id": "a78c7116-dd64-4dac-8ccc-7b88f509c01d",
+          "sender": "visitor",
+          "author": "ывпава",
+          "text": "ап",
+          "createdAt": "2026-12-14T13:58:19.952Z"
+        },
+        {
+          "id": "7e5bc970-12d8-4030-98c0-580b5a3090af",
+          "sender": "clinic",
+          "author": "Администратор",
+          "text": "татвоапвап",
+          "createdAt": "2026-12-14T13:58:33.137Z"
+        }
+      ]
+    },
+    {
+      "id": "430a6010-5577-46af-9433-2c149b6ed307",
+      "token": "455509be06c2e7b08047b182920bd685b56ee0c721cfa49a",
+      "name": "фывафыва",
+      "phone": "910 121 4480",
+      "createdAt": "2026-12-06T20:35:23.132Z",
+      "updatedAt": "2026-12-08T21:32:05.677Z",
+      "status": "open",
+      "unreadForAdmin": 2,
+      "unreadForVisitor": 0,
+      "messages": [
+        {
+          "id": "26d3ac9e-a47c-45fc-a6ff-e715d6a5b91e",
+          "sender": "clinic",
+          "text": "Здравствуйте! Это администратор клиники «Семейная Практика». Напишите ваш вопрос — мы поможем выбрать клинику, врача и удобное время.",
+          "createdAt": "2026-12-06T20:35:23.132Z"
+        },
+        {
+          "id": "e324d95c-ff6b-49cd-bddb-fe85411f3d02",
+          "sender": "visitor",
+          "text": "привет привет",
+          "createdAt": "2026-12-06T20:35:23.132Z"
+        },
+        {
+          "id": "9ec95cbf-c20d-47ed-a180-751f60386243",
+          "sender": "visitor",
+          "author": "фывафыва",
+          "text": "фывфыв",
+          "createdAt": "2026-12-08T21:32:05.677Z"
+        }
+      ]
+    }
+  ]
+}

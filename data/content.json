@@ -1,0 +1,6234 @@
+{
+  "site": {
+    "name": "Семейная Практика",
+    "tagline": "Медицинский центр премиум-класса",
+    "phone": "+7 (831) 266-03-06",
+    "phoneHref": "+78312660306",
+    "email": "info@psi-praktika.ru",
+    "address": "Нижний Новгород, ул. Новая, 17Б",
+    "address2": "Нижний Новгород, ул. Академика Сахарова, 101",
+    "hours": "Круглосуточно",
+    "license": "ЛО-52-01-006445",
+    "founded": "2018",
+    "ctaLabel": "Записаться на приём",
+    "ctaLink": "#contacts",
+    "clinics": [
+      {
+        "id": "psi",
+        "name": "Семейная Практика",
+        "short": "Психиатрия, психотерапия и наркология",
+        "tagline": "Медицинский центр премиум-класса",
+        "address": "Нижний Новгород, ул. Новая, 17Б",
+        "phone": "+7 (831) 266-03-06",
+        "phoneHref": "+78312660306",
+        "email": "info@psi-praktika.ru",
+        "hours": "Круглосуточно, без выходных",
+        "description": "Частный медицинский центр психиатрии, психотерапии и наркологии. Круглосуточная помощь, стационар и онлайн-консультации.",
+        "accent": "purple",
+        "logo": "/images/logo.svg",
+        "mapLink": "https://yandex.ru/maps/?text=Нижний%20Новгород%2C%20улица%20Новая%2C%2017Б"
+      },
+      {
+        "id": "plus",
+        "name": "Семейная Практика+",
+        "short": "Клиника для всей семьи",
+        "tagline": "Многопрофильный центр для всей семьи",
+        "address": "Нижний Новгород, ул. Академика Сахарова, 101",
+        "phone": "+7 (831) 265-33-99",
+        "phoneHref": "+78312653399",
+        "email": "admin@sem-praktika.ru",
+        "hours": "Ежедневно с 8:00 до 21:00",
+        "description": "Многопрофильная клиника для всей семьи: терапия, кардиология, гинекология, педиатрия, неврология, массаж и психологический центр.",
+        "accent": "green",
+        "logo": "/images/logo-plus.png",
+        "mapLink": "https://yandex.ru/maps/?text=Нижний%20Новгород%2C%20улица%20Академика%20Сахарова%2C%20101"
+      }
+    ],
+    "prodoctorovUrl": "https://prodoctorov.ru/nnovgorod/lpu/78040-semyaynaya-praktika-plyus/"
+  },
+  "hero": {
+    "badge": "Частная клиника в Нижнем Новгороде · с 2018 года",
+    "title": "Клиника психиатрии, психотерапии и наркологии",
+    "subtitle": "Бережная помощь дипломированных врачей и психологов. Анонимно, без осуждения — очно в клинике или онлайн.",
+    "image": "/images/gallery-1.webp",
+    "imageAlt": "Интерьер клиники «Семейная Практика»",
+    "imageCardTitle": "Полная анонимность",
+    "imageCardText": "Без постановки на учёт",
+    "primaryCta": {
+      "label": "Записаться на приём",
+      "href": "#contacts"
+    },
+    "secondaryCta": {
+      "label": "Наши специалисты",
+      "href": "#doctors"
+    },
+    "features": [
+      {
+        "icon": "shield",
+        "title": "Полная анонимность"
+      },
+      {
+        "icon": "clock",
+        "title": "Круглосуточная помощь"
+      },
+      {
+        "icon": "layers",
+        "title": "Комплексный подход"
+      },
+      {
+        "icon": "video",
+        "title": "Онлайн-консультации"
+      }
+    ],
+    "stats": [
+      {
+        "value": "с 2018",
+        "label": "года заботимся о семьях"
+      },
+      {
+        "value": "20+",
+        "label": "врачей и психологов"
+      },
+      {
+        "value": "24/7",
+        "label": "остаёмся на связи"
+      }
+    ]
+  },
+  "quickActions": [
+    {
+      "icon": "calendar",
+      "title": "Записаться на приём",
+      "text": "Подберём врача и удобное время",
+      "href": "#contacts"
+    },
+    {
+      "icon": "message",
+      "title": "Задать вопрос",
+      "text": "Ответим анонимно и бережно",
+      "href": "#contacts"
+    },
+    {
+      "icon": "card",
+      "title": "Оплатить услуги",
+      "text": "Быстрая оплата онлайн",
+      "href": "#contacts"
+    },
+    {
+      "icon": "clipboard",
+      "title": "Пройти тест",
+      "text": "Оцените своё состояние",
+      "href": "#contacts"
+    }
+  ],
+  "directions": {
+    "eyebrow": "Направления",
+    "title": "Помогаем в сложных и деликатных темах",
+    "text": "Команда клиники объединяет психиатров, психотерапевтов, психологов и наркологов — помощь подбирается под ваш запрос.",
+    "items": [
+      {
+        "title": "Психиатрия",
+        "description": "Диагностика и лечение психических расстройств у взрослых и детей.",
+        "icon": "brain",
+        "tone": "violet",
+        "items": [
+          "Шизофрения",
+          "Биполярное расстройство",
+          "Болезнь Альцгеймера",
+          "Психоз",
+          "ОКР и навязчивости",
+          "Бессонница",
+          "Суицидальное поведение",
+          "Самоповреждения"
+        ],
+        "link": "#contacts",
+        "clinic": "psi"
+      },
+      {
+        "title": "Психотерапия и психология",
+        "description": "Поддержка в эмоциональных трудностях и кризисных состояниях.",
+        "icon": "heart",
+        "tone": "mint",
+        "items": [
+          "Депрессия",
+          "Панические атаки",
+          "Неврозы и фобии",
+          "Расстройства пищевого поведения",
+          "Семейные конфликты",
+          "Детские страхи",
+          "Хроническая усталость",
+          "Стресс"
+        ],
+        "link": "#contacts",
+        "clinic": "both"
+      },
+      {
+        "title": "Наркология",
+        "description": "Лечение зависимостей и поддержка близких на каждом этапе.",
+        "icon": "leaf",
+        "tone": "plum",
+        "items": [
+          "Алкоголизм",
+          "Наркомания",
+          "Никотиновая зависимость",
+          "Игромания",
+          "Кодирование",
+          "Детоксикация",
+          "Профилактика срыва",
+          "Программа для родственников"
+        ],
+        "link": "#contacts",
+        "clinic": "psi"
+      },
+      {
+        "title": "Неврология",
+        "description": "Помощь при неврологических заболеваниях и нарушениях сна.",
+        "icon": "activity",
+        "tone": "sage",
+        "items": [
+          "Болезнь Паркинсона",
+          "Болезнь Альцгеймера",
+          "Хорея Гентингтона",
+          "Эпилепсия",
+          "Мигрень и головные боли",
+          "Невралгии",
+          "Нарушения сна",
+          "Последствия инсульта"
+        ],
+        "link": "#contacts",
+        "clinic": "psi"
+      },
+      {
+        "title": "Новое направление",
+        "description": "Голованя боль",
+        "icon": "shield",
+        "tone": "mint",
+        "items": [
+          "Услуга"
+        ],
+        "link": "#contacts",
+        "clinic": "psi"
+      },
+      {
+        "title": "Терапия и кардиология",
+        "description": "Наблюдение взрослых пациентов, диагностика и лечение сердечно-сосудистых заболеваний.",
+        "icon": "activity",
+        "tone": "violet",
+        "clinic": "plus",
+        "items": [
+          "Приём терапевта",
+          "Приём кардиолога",
+          "ЭКГ и расшифровка",
+          "Холтеровское мониторирование",
+          "Суточное мониторирование АД",
+          "Ведение пациента",
+          "Разбор анализов",
+          "Профилактические осмотры"
+        ],
+        "link": "#doctors"
+      },
+      {
+        "title": "Акушерство и гинекология",
+        "description": "Бережное женское здоровье: приём гинеколога, диагностика и малые гинекологические процедуры.",
+        "icon": "heart",
+        "tone": "plum",
+        "clinic": "plus",
+        "items": [
+          "Приём акушера-гинеколога",
+          "Кольпоскопия",
+          "Биопсия шейки матки",
+          "УЗИ органов малого таза",
+          "Установка и удаление ВМС",
+          "Ведение беременности",
+          "Подбор контрацепции",
+          "Лечение инфекций"
+        ],
+        "link": "#doctors"
+      },
+      {
+        "title": "Педиатрия",
+        "description": "Помощь детям от рождения до 18 лет: профилактика, лечение и поддержка родителей.",
+        "icon": "user",
+        "tone": "mint",
+        "clinic": "plus",
+        "items": [
+          "Приём педиатра",
+          "Детская кардиология",
+          "Вакцинация",
+          "Календарь прививок",
+          "Ведение детей раннего возраста",
+          "Разбор анализов",
+          "Второе мнение",
+          "Справки и осмотры"
+        ],
+        "link": "#doctors"
+      },
+      {
+        "title": "Эндокринология и УЗИ",
+        "description": "Заболевания щитовидной железы, гормональные нарушения и ультразвуковая диагностика.",
+        "icon": "flask",
+        "tone": "violet",
+        "clinic": "plus",
+        "items": [
+          "Приём эндокринолога",
+          "Тиреоидология",
+          "УЗИ щитовидной железы",
+          "УЗИ молочных желез",
+          "УЗИ органов брюшной полости",
+          "УЗИ мягких тканей",
+          "Гормональные обследования",
+          "Подбор терапии"
+        ],
+        "link": "#doctors"
+      },
+      {
+        "title": "Травматология и ортопедия",
+        "description": "Помощь при болях в спине и суставах, мануальная терапия и восстановление после травм.",
+        "icon": "route",
+        "tone": "plum",
+        "clinic": "plus",
+        "items": [
+          "Приём травматолога-ортопеда",
+          "Мануальная терапия",
+          "Лечебные блокады",
+          "Внутрисуставные инъекции",
+          "Лечение болей в спине",
+          "Вправление вывихов",
+          "Гипсовая иммобилизация",
+          "Детская ортопедия"
+        ],
+        "link": "#doctors"
+      },
+      {
+        "title": "Массаж и реабилитация",
+        "description": "Лечебный и восстановительный массаж для взрослых и детей, программы реабилитации.",
+        "icon": "leaf",
+        "tone": "mint",
+        "clinic": "plus",
+        "items": [
+          "Лечебный массаж",
+          "Детский массаж",
+          "Массаж при дисплазии",
+          "Реабилитация после травм",
+          "Массаж спины и шеи",
+          "Лимфодренажный массаж",
+          "Курсовое лечение",
+          "Домашняя гимнастика"
+        ],
+        "link": "#doctors"
+      },
+      {
+        "title": "Психологический центр",
+        "description": "Психологи, психотерапевты, семейная и групповая терапия — очно и онлайн.",
+        "icon": "heart",
+        "tone": "violet",
+        "clinic": "plus",
+        "items": [
+          "Индивидуальная психотерапия",
+          "Семейная терапия",
+          "Групповая терапия",
+          "Подростковый психолог",
+          "Детский психолог",
+          "Психосоматика",
+          "Работа с тревогой",
+          "Онлайн-консультации"
+        ],
+        "link": "#doctors"
+      },
+      {
+        "title": "Дерматовенерология",
+        "description": "Диагностика и лечение кожных заболеваний, консультации дерматовенеролога.",
+        "icon": "sparkles",
+        "tone": "plum",
+        "clinic": "plus",
+        "items": [
+          "Приём дерматовенеролога",
+          "Диагностика кожи",
+          "Лечение псориаза",
+          "Лечение нейродермита",
+          "Угревая сыпь",
+          "Грибковые заболевания",
+          "Подбор ухода",
+          "Профилактика обострений"
+        ],
+        "link": "#doctors"
+      },
+      {
+        "title": "Дневной стационар",
+        "description": "Наблюдение и инфузионная терапия без круглосуточного пребывания в клинике.",
+        "icon": "clock",
+        "tone": "sage",
+        "clinic": "plus",
+        "items": [
+          "Капельницы",
+          "Инфузионная терапия",
+          "Наблюдение врача",
+          "Внутривенные инъекции",
+          "Забор анализов",
+          "Восстановительные программы",
+          "Комфортные палаты",
+          "Запись по времени"
+        ],
+        "link": "#contacts"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "О медицинском центре",
+    "title": "Клиника, в которой не страшно",
+    "text": "«Семейная Практика» — частный медицинский центр психиатрии и наркологии для всей семьи в центре Нижнего Новгорода. С 2018 года мы помогаем людям возвращаться к спокойной жизни, сохраняя уважение, конфиденциальность и человеческое отношение.",
+    "bullets": [
+      "Неврологи, психиатры, наркологи, психологи и психотерапевты",
+      "Индивидуальная схема лечения и персональный подбор специалиста",
+      "Полная анонимность — без постановки на учёт",
+      "Очно в двух филиалах и онлайн по всей России"
+    ],
+    "stats": [
+      {
+        "value": "2018",
+        "label": "год основания клиники"
+      },
+      {
+        "value": "20+",
+        "label": "специалистов в команде"
+      },
+      {
+        "value": "2",
+        "label": "филиала в Нижнем Новгороде"
+      },
+      {
+        "value": "24/7",
+        "label": "круглосуточная помощь"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/gallery-2.webp",
+        "alt": "Палата клиники"
+      },
+      {
+        "src": "/images/gallery-3.webp",
+        "alt": "Пространство клиники"
+      },
+      {
+        "src": "/images/gallery-4.webp",
+        "alt": "Зона отдыха клиники"
+      }
+    ],
+    "cta": {
+      "label": "Подробнее о клинике",
+      "href": "#contacts"
+    }
+  },
+  "stationar": {
+    "eyebrow": "Стационар",
+    "title": "Госпитализация в стационар",
+    "text": "Комфортные палаты, круглосуточное наблюдение специалистов и индивидуальная программа лечения. Для иногородних пациентов — дорога за счёт клиники.",
+    "plans": [
+      {
+        "name": "Палата «Стандарт»",
+        "price": "от 9 000 ₽",
+        "unit": "в сутки",
+        "description": "Уютная четырехместная палата со всей необходимой мебелью и медицинским сопровождением.",
+        "image": "/images/stationar-standart.webp",
+        "featured": false,
+        "features": [
+          "Капельницы очищающие",
+          "Капельницы для работы мозга и печени",
+          "Медикаментозная терапия",
+          "Психотерапевтическая помощь",
+          "Наблюдение специалистов",
+          "Трёхразовое питание",
+          "Больничный лист"
+        ]
+      },
+      {
+        "name": "Палата «VIP»",
+        "price": "от 15 000 ₽",
+        "unit": "в сутки",
+        "description": "Личная палата с телевизором, кондиционером, душем и туалетом. Максимум приватности и комфорта.",
+        "image": "/images/stationar-vip.webp",
+        "featured": true,
+        "features": [
+          "Личная палата",
+          "Телевизор и кондиционер",
+          "Душ и туалет",
+          "Медикаментозная терапия",
+          "Наблюдение специалистов",
+          "Индивидуальный выбор блюд",
+          "Больничный лист"
+        ]
+      }
+    ]
+  },
+  "chief": {
+    "eyebrow": "Колонка главного врача",
+    "title": "Говорим о психическом здоровье открыто",
+    "name": "Харабурова Татьяна Леонидовна",
+    "role": "Организатор здравоохранения высшей категории, групповой психотерапевт",
+    "photo": "/images/chief.webp",
+    "quote": "Забота о психическом здоровье начинается с разрешения себе обратиться за помощью. Мы создаём пространство, где это можно сделать без страха и стыда.",
+    "posts": [
+      {
+        "date": "2024",
+        "title": "Привет, дорогие друзья! Пришло время смахнуть пыль с моей странички",
+        "excerpt": "Наш институт системной терапии психических расстройств начинает трёхлетнюю онлайн-программу обучения системной терапии.",
+        "link": "#"
+      },
+      {
+        "date": "2024",
+        "title": "Системная семейная терапия расстройств пищевого поведения",
+        "excerpt": "Семинар с Татьяной Харабуровой и Еленой Смиренской состоялся и прошёл с большим успехом.",
+        "link": "#"
+      },
+      {
+        "date": "25 января",
+        "title": "Психологическая группа для детей от 10 до 12 лет",
+        "excerpt": "Приглашаем детей и родителей в бережную группу, где учатся понимать эмоции и строить отношения.",
+        "link": "#"
+      }
+    ]
+  },
+  "advantages": {
+    "eyebrow": "Почему нам доверяют",
+    "title": "Спокойствие и ясность на каждом шаге",
+    "text": "Мы убрали всё, что мешает начать лечение: очереди, осуждение и лишние формальности.",
+    "items": [
+      {
+        "icon": "shield",
+        "title": "Анонимно",
+        "text": "Не фиксируем данные и не ставим на учёт. Информация остаётся между вами и врачом."
+      },
+      {
+        "icon": "clock",
+        "title": "Круглосуточный контроль",
+        "text": "За состоянием пациента в стационаре непрерывно следят специалисты клиники."
+      },
+      {
+        "icon": "badge",
+        "title": "Официально",
+        "text": "Действующая лицензия на медицинскую деятельность и прозрачные условия лечения."
+      },
+      {
+        "icon": "flask",
+        "title": "Научный подход",
+        "text": "Современные стандарты психофармакотерапии и доказательные методики психотерапии."
+      },
+      {
+        "icon": "user",
+        "title": "Индивидуальный подход",
+        "text": "Разрабатываем персональную схему лечения и подбираем психотерапевта под ваш запрос."
+      },
+      {
+        "icon": "route",
+        "title": "Дорога за счёт клиники",
+        "text": "При госпитализации в стационар для иногородних пациентов организуем и оплачиваем дорогу."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Не откладывайте заботу о себе на потом",
+    "text": "Консультации очно в клинике или онлайн — дипломированными врачами и психологами. Первый шаг может быть совсем небольшим.",
+    "primary": {
+      "label": "Записаться на приём",
+      "href": "#contacts"
+    },
+    "secondary": {
+      "label": "Позвонить в клинику",
+      "href": "tel:+78312660306"
+    }
+  },
+  "doctors": {
+    "eyebrow": "Специалисты",
+    "title": "Команда, которой можно доверить себя",
+    "text": "У каждого специалиста за плечами внушительный опыт и безукоризненная репутация. Выберите врача или доверьте подбор нам.",
+    "filters": [
+      "Все",
+      "Психиатрия",
+      "Психотерапия",
+      "Психология",
+      "Наркология",
+      "Гинекология",
+      "Педиатрия",
+      "Кардиология",
+      "Терапия",
+      "Неврология",
+      "Эндокринология",
+      "Травматология",
+      "Психосоматика",
+      "УЗИ"
+    ],
+    "items": [
+      {
+        "name": "Харабурова Татьяна Леонидовна",
+        "role": "Психотерапевт, семейный психотерапевт",
+        "photo": "/images/doctor-haraburova.webp",
+        "price": "от 12 000 ₽",
+        "tags": [
+          "Психотерапия",
+          "Психология"
+        ],
+        "specializations": [
+          "Психотерапия",
+          "Семейная терапия",
+          "Психология"
+        ],
+        "locations": [
+          "Новая, 17Б",
+          "Сахарова, 101",
+          "Онлайн"
+        ],
+        "id": "haraburova-tatyana-leonidovna",
+        "clinics": [
+          "psi",
+          "plus"
+        ],
+        "about": "",
+        "experience": "",
+        "education": "",
+        "slots": [
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": "Ближайшее окно"
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "haraburova-tatyana-leonidovna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 12 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Заглядимова Елена Сергеевна",
+        "role": "Главный врач, психиатр",
+        "photo": "/images/doctor-zaglyadimova.webp",
+        "price": "от 5 000 ₽",
+        "tags": [
+          "Психиатрия",
+          "Психотерапия"
+        ],
+        "specializations": [
+          "Психиатрия",
+          "Психотерапия",
+          "Детская психиатрия"
+        ],
+        "locations": [
+          "Новая, 17Б",
+          "Сахарова, 101",
+          "Онлайн"
+        ],
+        "id": "zaglyadimova-elena-sergeevna",
+        "clinics": [
+          "psi",
+          "plus"
+        ],
+        "about": "",
+        "experience": "",
+        "education": "",
+        "slots": [
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zaglyadimova-elena-sergeevna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Родионов Артём Сергеевич",
+        "role": "Заместитель главного врача, нарколог",
+        "photo": "/images/doctor-rodionov.webp",
+        "price": "от 6 000 ₽",
+        "tags": [
+          "Наркология",
+          "Психиатрия"
+        ],
+        "specializations": [
+          "Наркология",
+          "Психиатрия",
+          "Сексология"
+        ],
+        "locations": [
+          "Новая, 17Б",
+          "Сахарова, 101"
+        ],
+        "id": "rodionov-artem-sergeevich",
+        "clinics": [
+          "psi",
+          "plus"
+        ],
+        "about": "",
+        "experience": "",
+        "education": "",
+        "slots": [
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "rodionov-artem-sergeevich-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Доронина Ольга Юрьевна",
+        "role": "Психолог, семейный психотерапевт",
+        "photo": "/images/doctor-doronina.webp",
+        "price": "от 6 000 ₽",
+        "tags": [
+          "Психология",
+          "Психотерапия"
+        ],
+        "specializations": [
+          "Психология",
+          "Семейная терапия",
+          "Подростки"
+        ],
+        "locations": [
+          "Новая, 17Б",
+          "Сахарова, 101",
+          "Онлайн"
+        ],
+        "id": "doronina-olga-yurevna",
+        "clinics": [
+          "psi",
+          "plus"
+        ],
+        "about": "",
+        "experience": "",
+        "education": "",
+        "slots": [
+          {
+            "id": "doronina-olga-yurevna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": "Ближайшее окно"
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "doronina-olga-yurevna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": true,
+            "bookedAt": "2026-12-14T13:56:32.754Z",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Купцова Ирина Витольдовна",
+        "role": "Психотерапевт, клинический психолог",
+        "photo": "/images/doctor-kupcova.webp",
+        "price": "от 6 700 ₽",
+        "tags": [
+          "Психотерапия",
+          "Психология"
+        ],
+        "specializations": [
+          "Психотерапия",
+          "Семейная терапия",
+          "Подростки"
+        ],
+        "locations": [
+          "Новая, 17Б",
+          "Сахарова, 101",
+          "Онлайн"
+        ],
+        "id": "kupcova-irina-vitoldovna",
+        "clinics": [
+          "psi",
+          "plus"
+        ],
+        "about": "",
+        "experience": "",
+        "education": "",
+        "slots": [
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kupcova-irina-vitoldovna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 700 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Смиренская Елена Александровна",
+        "role": "Психолог, психотерапевт",
+        "photo": "/images/doctor-smirenskaya.webp",
+        "price": "от 7 000 ₽",
+        "tags": [
+          "Психология",
+          "Психотерапия"
+        ],
+        "specializations": [
+          "Психология",
+          "Семейная терапия",
+          "Подростки"
+        ],
+        "locations": [
+          "Новая, 17Б",
+          "Онлайн"
+        ],
+        "id": "smirenskaya-elena-aleksandrovna",
+        "clinics": [
+          "psi"
+        ],
+        "about": "",
+        "experience": "",
+        "education": "",
+        "slots": [
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "smirenskaya-elena-aleksandrovna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 7 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Колчин Алексей Евгеньевич",
+        "role": "Психолог, психотерапевт",
+        "photo": "/images/doctor-kolchin.webp",
+        "price": "от 6 000 ₽",
+        "tags": [
+          "Психология",
+          "Психотерапия"
+        ],
+        "specializations": [
+          "Психология",
+          "Семейная терапия",
+          "Подростки"
+        ],
+        "locations": [
+          "Новая, 17Б",
+          "Онлайн"
+        ],
+        "id": "kolchin-aleksey-evgenevich",
+        "clinics": [
+          "psi"
+        ],
+        "about": "",
+        "experience": "",
+        "education": "",
+        "slots": [
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": "Ближайшее окно"
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "kolchin-aleksey-evgenevich-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Лацплес Пётр Ренгольдович",
+        "role": "Психиатр, психотерапевт",
+        "photo": "/images/doctor-laczples.webp",
+        "price": "от 10 000 ₽",
+        "tags": [
+          "Психиатрия",
+          "Психотерапия"
+        ],
+        "specializations": [
+          "Психиатрия",
+          "Психотерапия"
+        ],
+        "locations": [
+          "Новая, 17Б",
+          "Сахарова, 101"
+        ],
+        "id": "lacples-petr-rengoldovich",
+        "clinics": [
+          "psi",
+          "plus"
+        ],
+        "about": "",
+        "experience": "",
+        "education": "",
+        "slots": [
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "lacples-petr-rengoldovich-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 10 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Золина Светлана Александровна",
+        "role": "Психолог, психотерапевт",
+        "photo": "/images/doctor-zolina.webp",
+        "price": "от 3 200 ₽",
+        "tags": [
+          "Психология",
+          "Психотерапия"
+        ],
+        "specializations": [
+          "Психология",
+          "Семейная терапия",
+          "Групповая терапия"
+        ],
+        "locations": [
+          "Новая, 17Б"
+        ],
+        "id": "zolina-svetlana-aleksandrovna",
+        "clinics": [
+          "psi"
+        ],
+        "about": "",
+        "experience": "",
+        "education": "",
+        "slots": [
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zolina-svetlana-aleksandrovna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 3 200 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Ананикян Тигран Левонович",
+        "role": "Психиатр, психиатр-нарколог",
+        "photo": "/images/plus-ananikyan.jpg",
+        "price": "от 4 500 ₽",
+        "tags": [
+          "Психиатрия",
+          "Наркология"
+        ],
+        "specializations": [
+          "Психиатрия",
+          "Наркология",
+          "Психотерапия"
+        ],
+        "locations": [
+          "Сахарова, 101"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "28 лет",
+        "education": "НижГМА — профессиональная переподготовка по психиатрии и психиатрии-наркологии.",
+        "about": "Диагностика и лечение эндогенных психических заболеваний, неврозов, расстройств личности и зависимостей. Принимает взрослых и подростков с 14 лет.",
+        "id": "ananikyan-tigran-levonovich",
+        "slots": [
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "ananikyan-tigran-levonovich-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Бонгомин Исаак Джон",
+        "role": "Травматолог-ортопед, мануальный терапевт",
+        "photo": "/images/plus-bongomin.jpg",
+        "price": "от 3 000 ₽",
+        "tags": [
+          "Травматология",
+          "Ортопедия"
+        ],
+        "specializations": [
+          "Травматология",
+          "Ортопедия",
+          "Мануальная терапия"
+        ],
+        "locations": [
+          "Сахарова, 101"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "5 лет",
+        "education": "Высшее медицинское образование, специализация по травматологии и ортопедии.",
+        "about": "Лечение заболеваний опорно-двигательной системы, болей в спине и суставах, мануальная терапия и восстановление после травм.",
+        "id": "bongomin-isaak-dzhon",
+        "slots": [
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": "Ближайшее окно"
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "bongomin-isaak-dzhon-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Гусев Сергей Валерьевич",
+        "role": "Врач-невролог высшей категории",
+        "photo": "/images/plus-gusev.jpg",
+        "price": "от 5 000 ₽",
+        "tags": [
+          "Неврология"
+        ],
+        "specializations": [
+          "Неврология",
+          "Взрослая неврология",
+          "Детская неврология"
+        ],
+        "locations": [
+          "Сахарова, 101"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "30 лет",
+        "education": "Высшая квалификационная категория, отличник здравоохранения.",
+        "about": "Профилактика, лечение и реабилитация после инсульта, терапия головных болей, головокружений и вегетативной дистонии.",
+        "id": "gusev-sergey-valerevich",
+        "slots": [
+          {
+            "id": "gusev-sergey-valerevich-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "gusev-sergey-valerevich-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Жуков Михаил Алимпиевич",
+        "role": "Эндокринолог-тиреоидолог, хирург",
+        "photo": "/images/plus-zhukov.jpg",
+        "price": "от 3 500 ₽",
+        "tags": [
+          "Эндокринология",
+          "УЗИ"
+        ],
+        "specializations": [
+          "Эндокринология",
+          "Тиреоидология",
+          "УЗИ",
+          "Хирургия"
+        ],
+        "locations": [
+          "Сахарова, 101"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "21 год",
+        "education": "Высшее медицинское образование, специализация по хирургии и эндокринологии.",
+        "about": "Диагностика и лечение заболеваний щитовидной и паращитовидных желез, ультразвуковая диагностика щитовидной железы, молочных желез и органов брюшной полости.",
+        "id": "zhukov-mihail-alimpievich",
+        "slots": [
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "zhukov-mihail-alimpievich-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Мазурова Любовь Алексеевна",
+        "role": "Врач-педиатр",
+        "photo": "/images/plus-mazurova.jpg",
+        "price": "от 1 500 ₽",
+        "tags": [
+          "Педиатрия"
+        ],
+        "specializations": [
+          "Педиатрия",
+          "Дети от 0 до 18 лет"
+        ],
+        "locations": [
+          "Сахарова, 101"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "с 2022 года",
+        "education": "Нижегородский медицинский базовый колледж, ПИМУ.",
+        "about": "Профилактика, диагностика и лечение заболеваний у детей, ведение детей раннего возраста, составление календаря прививок и разбор анализов.",
+        "id": "mazurova-lyubov-alekseevna",
+        "slots": [
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": "Ближайшее окно"
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mazurova-lyubov-alekseevna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 1 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Малыйкин Сергей Михайлович",
+        "role": "Психотерапевт, психиатр, нарколог",
+        "photo": "/images/plus-malyjkin.jpg",
+        "price": "от 5 000 ₽",
+        "tags": [
+          "Психиатрия",
+          "Наркология",
+          "Психотерапия"
+        ],
+        "specializations": [
+          "Психиатрия",
+          "Наркология",
+          "Психотерапия"
+        ],
+        "locations": [
+          "Сахарова, 101"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "более 15 лет",
+        "education": "Высшее медицинское образование, специализация по психиатрии и наркологии.",
+        "about": "Помощь при алкогольной и наркотической зависимости, вывод из запоя, противорецидивная терапия, лечение депрессии, тревоги, страхов и панических атак.",
+        "id": "malyykin-sergey-mihaylovich",
+        "slots": [
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "malyykin-sergey-mihaylovich-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 5 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Миколайчук Елена Николаевна",
+        "role": "Врач-терапевт высшей категории, психосоматолог",
+        "photo": "/images/plus-mikolaychuk.jpg",
+        "price": "от 3 000 ₽",
+        "tags": [
+          "Терапия",
+          "Психосоматика"
+        ],
+        "specializations": [
+          "Терапия",
+          "Психосоматика",
+          "УЗИ"
+        ],
+        "locations": [
+          "Сахарова, 101"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "30 лет",
+        "education": "НижГМА, курсы общего усовершенствования по терапии.",
+        "about": "Диагностика и лечение терапевтических заболеваний, помощь при психосоматических расстройствах, тревоге, напряжении и панических атаках.",
+        "id": "mikolaychuk-elena-nikolaevna",
+        "slots": [
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "mikolaychuk-elena-nikolaevna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Погосян Лилит Давидовна",
+        "role": "Акушер-гинеколог высшей категории",
+        "photo": "/images/plus-pogosyan.jpeg",
+        "price": "от 4 000 ₽",
+        "tags": [
+          "Гинекология"
+        ],
+        "specializations": [
+          "Акушерство",
+          "Гинекология",
+          "УЗИ"
+        ],
+        "locations": [
+          "Сахарова, 101"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "21 год",
+        "education": "Высшая квалификационная категория, повышение квалификации «Эндохирургия в гинекологии».",
+        "about": "Амбулаторный приём, кольпоскопия, биопсия шейки матки, установка и удаление ВМС, подбор контрацепции. Принимает пациентов с 18 лет.",
+        "id": "pogosyan-lilit-davidovna",
+        "slots": [
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": "Ближайшее окно"
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "pogosyan-lilit-davidovna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 4 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Сахарова Ирина Викторовна",
+        "role": "Психиатр, психотерапевт",
+        "photo": "/images/plus-saharova.jpg",
+        "price": "от 6 500 ₽",
+        "tags": [
+          "Психиатрия",
+          "Психотерапия"
+        ],
+        "specializations": [
+          "Психиатрия",
+          "Психотерапия",
+          "Семейная терапия"
+        ],
+        "locations": [
+          "Сахарова, 101",
+          "Онлайн"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "29 лет",
+        "education": "Высшее медицинское образование, специализация по психиатрии и психотерапии.",
+        "about": "Диагностика и лечение расстройств поведения, депрессии, фобий, тревожных расстройств, ОКР и панических атак. Принимает взрослых, детей и подростков с 3 лет.",
+        "id": "saharova-irina-viktorovna",
+        "slots": [
+          {
+            "id": "saharova-irina-viktorovna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "saharova-irina-viktorovna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Тонких Наталья Альбертовна",
+        "role": "Врач-психиатр, психотерапевт, нарколог",
+        "photo": "/images/plus-tonkih.jpg",
+        "price": "от 6 000 ₽",
+        "tags": [
+          "Психиатрия",
+          "Психотерапия",
+          "Наркология"
+        ],
+        "specializations": [
+          "Психиатрия",
+          "Психотерапия",
+          "Наркология"
+        ],
+        "locations": [
+          "Сахарова, 101",
+          "Новая, 17Б"
+        ],
+        "clinics": [
+          "plus",
+          "psi"
+        ],
+        "experience": "27 лет",
+        "education": "Высшее медицинское образование, специализация по психиатрии, психотерапии и наркологии.",
+        "about": "Диагностика и лечение расстройств невротического, психотического и пограничного спектров, нарушений настроения, сна и тревоги. Принимает с 14 лет.",
+        "id": "tonkih-natalya-albertovna",
+        "slots": [
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "tonkih-natalya-albertovna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "psi",
+            "duration": 60,
+            "price": "от 6 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Чернова Мария Сергеевна",
+        "role": "Врач-психиатр",
+        "photo": "/images/plus-chernova.jpg",
+        "price": "от 3 500 ₽",
+        "tags": [
+          "Психиатрия"
+        ],
+        "specializations": [
+          "Психиатрия"
+        ],
+        "locations": [
+          "Сахарова, 101"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "8 лет",
+        "education": "Пермская государственная медицинская академия, ординатура.",
+        "about": "Консультации врача-психиатра, диагностика и медикаментозная поддержка при тревожных и депрессивных состояниях.",
+        "id": "chernova-mariya-sergeevna",
+        "slots": [
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": "Ближайшее окно"
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernova-mariya-sergeevna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Чупрунова Екатерина Сергеевна",
+        "role": "Кардиолог, терапевт",
+        "photo": "/images/plus-chuprunova.jpg",
+        "price": "от 3 000 ₽",
+        "tags": [
+          "Кардиология",
+          "Терапия"
+        ],
+        "specializations": [
+          "Кардиология",
+          "Терапия"
+        ],
+        "locations": [
+          "Сахарова, 101"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "5 лет",
+        "education": "ПИМУ, лечебный факультет, ординатура по кардиологии.",
+        "about": "Диагностика и лечение сердечно-сосудистых заболеваний, подбор терапии, наблюдение пациентов с повышенным давлением.",
+        "id": "chuprunova-ekaterina-sergeevna",
+        "slots": [
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chuprunova-ekaterina-sergeevna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 000 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Чернышова Ирина Александровна",
+        "role": "Клинический психолог, семейный и подростковый психолог",
+        "photo": "/images/plus-chernyshova.jpg",
+        "price": "от 3 500 ₽",
+        "tags": [
+          "Психология",
+          "Психотерапия"
+        ],
+        "specializations": [
+          "Психология",
+          "Семейная терапия",
+          "Подростки"
+        ],
+        "locations": [
+          "Сахарова, 101",
+          "Онлайн"
+        ],
+        "clinics": [
+          "plus"
+        ],
+        "experience": "более 10 лет",
+        "education": "Высшее психологическое образование, клиническая психология.",
+        "about": "Помощь подросткам и семьям, работа с тревогой, самооценкой и отношениями. Индивидуальные и семейные консультации очно и онлайн.",
+        "id": "chernyshova-irina-aleksandrovna",
+        "slots": [
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-07-1000",
+            "date": "2026-12-07",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-07-1230",
+            "date": "2026-12-07",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-07-1600",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-08-1000",
+            "date": "2026-12-08",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-08-1230",
+            "date": "2026-12-08",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-09-1000",
+            "date": "2026-12-09",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-09-1230",
+            "date": "2026-12-09",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-09-1600",
+            "date": "2026-12-09",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-10-1000",
+            "date": "2026-12-10",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-10-1230",
+            "date": "2026-12-10",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-11-1000",
+            "date": "2026-12-11",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-11-1230",
+            "date": "2026-12-11",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-11-1600",
+            "date": "2026-12-11",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-12-1000",
+            "date": "2026-12-12",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-12-1230",
+            "date": "2026-12-12",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-14-1000",
+            "date": "2026-12-14",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-14-1230",
+            "date": "2026-12-14",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-14-1600",
+            "date": "2026-12-14",
+            "time": "16:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-15-1000",
+            "date": "2026-12-15",
+            "time": "10:00",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          },
+          {
+            "id": "chernyshova-irina-aleksandrovna-2026-12-15-1230",
+            "date": "2026-12-15",
+            "time": "12:30",
+            "clinicId": "plus",
+            "duration": 60,
+            "price": "от 3 500 ₽",
+            "booked": false,
+            "bookedAt": "",
+            "note": ""
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "eyebrow": "Видео",
+    "title": "Клиника в лицах и разговорах",
+    "text": "Интервью, эфиры и короткие объяснения специалистов о психическом здоровье.",
+    "linkLabel": "Все видео клиники",
+    "linkHref": "#",
+    "items": [
+      {
+        "title": "Психиатр Татьяна Харабурова: как не сойти с ума от бизнеса?",
+        "thumb": "/images/video-1.webp",
+        "youtubeId": "W67wXxQGyyU"
+      },
+      {
+        "title": "Психиатр и учредитель клиники Татьяна Харабурова — «Сердце Нижнего»",
+        "thumb": "/images/video-2.webp",
+        "youtubeId": "oPvtiwd2PLY"
+      }
+    ]
+  },
+  "book": {
+    "eyebrow": "Книга",
+    "title": "«Переосмысление психотерапии»",
+    "subtitle": "Маттео Сельвини",
+    "description": "Институт системной семейной терапии «Парадокс» выпустил книгу, в которой профессор Маттео Сельвини знакомит читателя с трудами Мары Сельвини Палаццоли и оригинальными методиками современной школы системной терапии. Много клинических случаев — будет интересна и специалистам, и пациентам.",
+    "price": "2 500 ₽",
+    "author": "Маттео Сельвини",
+    "translator": "Переводчик и научный редактор — Татьяна Харабурова",
+    "cover": "/images/book.webp",
+    "phone": "+7 (902) 668-41-15",
+    "phoneHref": "+79026684115",
+    "email": "vika280505@outlook.com",
+    "cta": {
+      "label": "Заказать книгу",
+      "href": "#contacts"
+    }
+  },
+  "reviews": {
+    "eyebrow": "Отзывы",
+    "title": "Истории тех, кто уже сделал шаг",
+    "text": "Публикуем отзывы с согласия пациентов. Имена изменены, чтобы сохранить анонимность.",
+    "items": [
+      {
+        "author": "Анна",
+        "meta": "Психотерапия · 8 месяцев",
+        "rating": 5,
+        "text": "Пришла в состоянии, когда казалось, что выхода нет. Здесь впервые не оценивали и не торопили. Сейчас я спокойно сплю и снова чувствую себя собой."
+      },
+      {
+        "author": "Дмитрий",
+        "meta": "Семейная терапия",
+        "rating": 5,
+        "text": "Мы с женой были на грани развода. Помогли услышать друг друга без обвинений. Отдельное спасибо за деликатность и отсутствие осуждения."
+      },
+      {
+        "author": "Мария",
+        "meta": "Онлайн-консультация",
+        "rating": 5,
+        "text": "Живу в другом городе, занималась онлайн. Всё организовано очень бережно: напоминания, спокойный ритм, никакой спешки. Рекомендую."
+      }
+    ]
+  },
+  "contacts": {
+    "eyebrow": "Контакты",
+    "title": "Первый шаг — просто оставить заявку",
+    "text": "Перезвоним анонимно, ответим на вопросы и подберём специалиста. Или напишите нам — мы на связи круглосуточно.",
+    "phone": "+7 (831) 266-03-06",
+    "phoneHref": "+78312660306",
+    "email": "info@psi-praktika.ru",
+    "addresses": [
+      "Нижний Новгород, ул. Новая, 17Б",
+      "Нижний Новгород, ул. Академика Сахарова, 101"
+    ],
+    "hours": "Круглосуточно, без выходных",
+    "mapLink": "https://yandex.ru/maps/?text=Нижний%20Новгород%2C%20улица%20Новая%2C%2017Б",
+    "mapLabel": "Открыть на карте",
+    "formTitle": "Записаться на приём",
+    "formText": "Оставьте контакты — администратор свяжется с вами в ближайшее время.",
+    "privacy": "Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности и обработкой персональных данных.",
+    "successTitle": "Заявка отправлена",
+    "successText": "Спасибо за доверие. Администратор свяжется с вами в ближайшее время."
+  },
+  "footer": {
+    "description": "Частная клиника психиатрии, психотерапии и наркологии для всей семьи. Работаем с 2018 года.",
+    "disclaimer": "Имеются противопоказания. Необходима консультация специалиста. Информация на сайте не является публичной офертой.",
+    "copyright": "© 2018–2026 Медицинский центр «Семейная Практика»",
+    "licenseLabel": "Медицинская лицензия"
+  },
+  "layout": {
+    "sections": [
+      {
+        "id": "hero",
+        "label": "Главный экран",
+        "enabled": true,
+        "order": 1
+      },
+      {
+        "id": "clinics",
+        "label": "Выбор клиники",
+        "enabled": true,
+        "order": 2
+      },
+      {
+        "id": "directions",
+        "label": "Направления",
+        "enabled": true,
+        "order": 3
+      },
+      {
+        "id": "about",
+        "label": "О клинике",
+        "enabled": true,
+        "order": 4
+      },
+      {
+        "id": "stationar",
+        "label": "Стационар",
+        "enabled": true,
+        "order": 5
+      },
+      {
+        "id": "chief",
+        "label": "Главный врач",
+        "enabled": true,
+        "order": 6
+      },
+      {
+        "id": "advantages",
+        "label": "Преимущества",
+        "enabled": true,
+        "order": 7
+      },
+      {
+        "id": "cta",
+        "label": "Призыв к действию",
+        "enabled": true,
+        "order": 8
+      },
+      {
+        "id": "doctors",
+        "label": "Специалисты",
+        "enabled": true,
+        "order": 9
+      },
+      {
+        "id": "videos",
+        "label": "Видео",
+        "enabled": true,
+        "order": 10
+      },
+      {
+        "id": "book",
+        "label": "Книга",
+        "enabled": true,
+        "order": 11
+      },
+      {
+        "id": "reviews",
+        "label": "Отзывы",
+        "enabled": true,
+        "order": 12
+      },
+      {
+        "id": "contacts",
+        "label": "Контакты и форма",
+        "enabled": true,
+        "order": 13
+      },
+      {
+        "id": "custom-1797257091719",
+        "label": "Заголовок блока",
+        "enabled": true,
+        "order": 13
+      }
+    ]
+  },
+  "customSections": [
+    {
+      "id": "custom-1797257091719",
+      "type": "cards",
+      "eyebrow": "Новый раздел",
+      "title": "Заголовок блока",
+      "text": "Короткое описание раздела.",
+      "enabled": true,
+      "items": [
+        {
+          "title": "Первый пункт",
+          "text": "Описание пункта.",
+          "icon": "sparkles"
+        },
+        {
+          "title": "Второй пункт",
+          "text": "Описание пункта.",
+          "icon": "heart"
+        }
+      ],
+      "cta": {
+        "label": "Записаться",
+        "href": "#contacts"
+      }
+    }
+  ],
+  "booking": {
+    "enabled": true,
+    "eyebrow": "Онлайн-запись",
+    "title": "Записаться к врачу",
+    "text": "Выберите специалиста, клинику и удобное время. Администратор подтвердит запись звонком.",
+    "successTitle": "Вы записаны",
+    "successText": "Спасибо! Мы сохранили вашу запись. Администратор клиники свяжется с вами для подтверждения.",
+    "fallbackTitle": "Нет свободных окон?",
+    "fallbackText": "Оставьте свои контакты — администратор подберёт удобное время и перезвонит.",
+    "privacy": "Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности и обработкой персональных данных.",
+    "leadDays": 30
+  },
+  "chat": {
+    "enabled": true,
+    "title": "Написать администратору",
+    "text": "Задайте вопрос анонимно — ответим в рабочее время клиники.",
+    "welcome": "Здравствуйте! Это администратор клиники «Семейная Практика». Напишите ваш вопрос — мы поможем выбрать клинику, врача и удобное время.",
+    "placeholder": "Ваш вопрос…"
+  }
+}
