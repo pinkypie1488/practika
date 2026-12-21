@@ -40,7 +40,6 @@ jobs:
           yc-sa-json-credentials: ${{ secrets.YC_SA_JSON_CREDENTIALS }}
           container-name: ${{ env.CONTAINER_NAME }}
           folder-id: ${{ env.FOLDER_ID }}
-          revision-service-account-id: ${{ secrets.YC_DEPLOY_SA_ID }}
           revision-cores: 1
           revision-memory: 512Mb
           revision-core-fraction: 100
