@@ -40,13 +40,14 @@ jobs:
           yc-sa-json-credentials: ${{ secrets.YC_SA_JSON_CREDENTIALS }}
           container-name: ${{ env.CONTAINER_NAME }}
           folder-id: ${{ env.FOLDER_ID }}
+          public: true
+          revision-service-account-id: ajefa7fr0mj9n7b1279g
           revision-cores: 1
           revision-memory: 512Mb
           revision-core-fraction: 100
           revision-concurrency: 8
           revision-image-url: ${{ env.IMAGE_TAG }}
           revision-execution-timeout: 60
-          revision-container-port: 3001
           revision-env: |
             NODE_ENV=production
             TRUST_PROXY=1
