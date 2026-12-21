@@ -41,7 +41,6 @@ jobs:
           container-name: ${{ env.CONTAINER_NAME }}
           folder-id: ${{ env.FOLDER_ID }}
           public: true
-          revision-service-account-id: ajefa7fr0mj9n7b1279g
           revision-cores: 1
           revision-memory: 512Mb
           revision-core-fraction: 100
